@@ -1,0 +1,990 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Маникюр в Минске — студия NailRoom | Онлайн-запись</title>
+<meta name="description" content="Студия маникюра NailRoom в Минске: маникюр, педикюр, наращивание ногтей. Цены в BYN, онлайн-запись, ответим в течение 2 часов.">
+<meta name="theme-color" content="#12060c">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://nailroom.by/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💅</text></svg>">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NailRoom">
+<meta property="og:title" content="Маникюр в Минске — студия NailRoom">
+<meta property="og:description" content="Маникюр, педикюр, наращивание. Цены в BYN. Онлайн-запись, ответим за 2 часа.">
+<meta property="og:locale" content="ru_BY">
+
+<!-- РАЗМЕТКА ДЛЯ ПОИСКОВИКОВ: NailSalon -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "NailSalon",
+  "name": "NailRoom",
+  "description": "Студия маникюра и педикюра в Минске. Маникюр с покрытием, наращивание, дизайн ногтей.",
+  "url": "https://nailroom.by/",
+  "telephone": "+375291234567",
+  "priceRange": "15–150 BYN",
+  "currenciesAccepted": "BYN",
+  "paymentAccepted": "Наличные, банковская карта, оплата по QR",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "ул. Зыбицкая, 6, 2 этаж",
+    "addressLocality": "Минск",
+    "postalCode": "220030",
+    "addressCountry": "BY"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 53.9045, "longitude": 27.5560 },
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+    "opens": "09:00", "closes": "21:00"
+  }],
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "128" }
+}
+</script>
+
+<!-- РАЗМЕТКА ДЛЯ ПОИСКОВИКОВ: FAQ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "Сколько длится маникюр?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Классический маникюр — около 60 минут, маникюр с гель-лаком — 90 минут, наращивание — до 2,5 часов." } },
+    { "@type": "Question", "name": "Как записаться на маникюр?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Оставьте заявку на сайте или позвоните по телефону +375 (29) 123-45-67. Мы отвечаем в течение 2 часов." } },
+    { "@type": "Question", "name": "Можно ли снять покрытие, сделанное в другом салоне?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Да, снимаем покрытие любой сложности. Снятие входит в стоимость маникюра с покрытием." } },
+    { "@type": "Question", "name": "Что делать, если нужно перенести запись?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Сообщите нам минимум за 3 часа — перенесём запись бесплатно на удобное время." } },
+    { "@type": "Question", "name": "Какие материалы вы используете?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Гипоаллергенные покрытия премиальных брендов. Инструменты стерилизуются в автоклаве и сухожаре." } }
+  ]
+}
+</script>
+
+<style>
+  :root{
+    --bg:#12060c;
+    --bg2:#1b0813;
+    --card:#250d1b;
+    --card2:#2f1022;
+    --border:#4b1a33;
+    --accent:#ff4d8d;
+    --accent2:#ff9dc0;
+    --text:#f8e9f0;
+    --muted:#cfa2b8;
+    --radius:18px;
+    --shadow:0 20px 50px -20px rgba(255,77,141,.35);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+    background:
+      radial-gradient(1200px 600px at 80% -10%, rgba(255,77,141,.16), transparent 60%),
+      radial-gradient(900px 500px at 0% 10%, rgba(255,77,141,.09), transparent 60%),
+      var(--bg);
+    color:var(--text);
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  a{color:var(--accent2);text-decoration:none;transition:.25s}
+  a:hover{color:var(--accent)}
+  img{max-width:100%;display:block}
+  .wrap{width:min(1140px,92vw);margin-inline:auto}
+  .section{padding:70px 0;scroll-margin-top:90px}
+  h1,h2,h3{line-height:1.2;letter-spacing:-.02em}
+  h1{font-size:clamp(2rem,5vw,3.4rem);font-weight:800}
+  h2{font-size:clamp(1.5rem,3.4vw,2.3rem);font-weight:800;margin-bottom:10px}
+  h3{font-size:1.15rem;font-weight:700}
+  .accent{color:var(--accent)}
+  .lead{color:var(--muted);font-size:1.06rem;max-width:60ch}
+  .eyebrow{
+    display:inline-block;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--accent2);border:1px solid var(--border);border-radius:999px;
+    padding:6px 14px;margin-bottom:16px;background:rgba(255,77,141,.06);
+  }
+  .section-head{margin-bottom:36px}
+
+  /* ---------- КНОПКИ ---------- */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:9px;
+    padding:15px 28px;border-radius:999px;border:1px solid transparent;
+    font-weight:700;font-size:1rem;cursor:pointer;font-family:inherit;
+    transition:transform .25s, box-shadow .3s, background .3s, color .3s, border-color .3s;
+    white-space:nowrap;
+  }
+  .btn-primary{
+    background:linear-gradient(135deg,#ff4d8d,#ff7bb0);
+    color:#20040f;box-shadow:0 12px 30px -10px rgba(255,77,141,.75);
+  }
+  .btn-primary:hover{transform:translateY(-3px);box-shadow:0 18px 40px -12px rgba(255,77,141,.9);color:#20040f}
+  .btn-ghost{background:transparent;border-color:var(--border);color:var(--text)}
+  .btn-ghost:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-3px)}
+  .btn-sm{padding:11px 20px;font-size:.9rem}
+
+  /* ---------- ХЕДЕР ---------- */
+  .site-header{
+    position:sticky;top:0;z-index:60;
+    backdrop-filter:blur(14px);
+    background:rgba(18,6,12,.82);
+    border-bottom:1px solid var(--border);
+  }
+  .header-inner{display:flex;align-items:center;gap:18px;padding:14px 0;flex-wrap:wrap}
+  .logo{font-weight:800;font-size:1.25rem;color:var(--text);display:flex;align-items:center;gap:8px}
+  .logo em{font-style:normal;color:var(--accent)}
+  .nav{display:flex;gap:6px;flex-wrap:wrap;margin-left:auto}
+  .nav a{
+    color:var(--muted);font-size:.94rem;font-weight:600;
+    padding:8px 13px;border-radius:999px;transition:.25s;
+  }
+  .nav a:hover,.nav a.active{color:var(--text);background:rgba(255,77,141,.14)}
+  .header-call{padding:11px 20px;font-size:.9rem}
+
+  /* ---------- СТРАНИЦЫ / АНИМАЦИИ ПЕРЕХОДА ---------- */
+  .page{display:none}
+  .page.active{display:block}
+  .anim{animation:pageIn .5s cubic-bezier(.22,.9,.3,1) both}
+  @keyframes pageIn{
+    from{opacity:0;transform:translateY(26px) scale(.995)}
+    to{opacity:1;transform:none}
+  }
+
+  /* ---------- HERO ---------- */
+  .hero{padding:70px 0 60px;position:relative;overflow:hidden}
+  .hero::before{
+    content:"";position:absolute;width:620px;height:620px;border-radius:50%;
+    background:radial-gradient(circle,rgba(255,77,141,.28),transparent 65%);
+    top:-240px;right:-160px;pointer-events:none;filter:blur(10px);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:50px;align-items:center;position:relative}
+  .hero p.lead{margin:20px 0 30px}
+  .hero-actions{display:flex;gap:14px;flex-wrap:wrap}
+  .badge-2h{
+    display:inline-flex;align-items:center;gap:10px;margin-top:26px;
+    background:rgba(255,77,141,.1);border:1px solid var(--border);
+    border-radius:999px;padding:10px 18px;font-size:.9rem;color:var(--accent2);font-weight:600;
+  }
+  .dot{width:9px;height:9px;border-radius:50%;background:#4dffa1;box-shadow:0 0 0 0 rgba(77,255,161,.7);animation:pulse 2s infinite}
+  @keyframes pulse{70%{box-shadow:0 0 0 12px rgba(77,255,161,0)}100%{box-shadow:0 0 0 0 rgba(77,255,161,0)}}
+  .hero-photo{
+    border-radius:26px;overflow:hidden;border:1px solid var(--border);
+    box-shadow:var(--shadow);background:linear-gradient(150deg,#3a1226,#5c1f3d);
+    aspect-ratio:4/5;display:grid;place-items:center;font-size:6rem;position:relative;
+    animation:floaty 6s ease-in-out infinite;
+  }
+  .hero-photo::after{
+    content:"";position:absolute;inset:0;
+    background:radial-gradient(circle at 30% 20%,rgba(255,77,141,.4),transparent 62%);
+  }
+  @keyframes floaty{50%{transform:translateY(-14px)}}
+  .hero-photo figcaption{
+    position:absolute;left:0;right:0;bottom:0;padding:16px 18px;
+    background:linear-gradient(transparent,rgba(10,3,7,.92));
+    font-size:.85rem;color:var(--muted);z-index:2;text-align:left;
+  }
+
+  /* ---------- КАРТОЧКИ ---------- */
+  .grid{display:grid;gap:22px}
+  .grid-3{grid-template-columns:repeat(3,1fr)}
+  .grid-2{grid-template-columns:repeat(2,1fr)}
+  .card{
+    background:linear-gradient(160deg,var(--card),var(--card2));
+    border:1px solid var(--border);border-radius:var(--radius);
+    padding:26px;transition:transform .35s, border-color .35s, box-shadow .35s;
+  }
+  .card:hover{transform:translateY(-6px);border-color:rgba(255,77,141,.55);box-shadow:var(--shadow)}
+
+  /* ---------- КАТАЛОГ ---------- */
+  .service{display:flex;flex-direction:column;gap:14px;height:100%}
+  .service .ico{font-size:2rem}
+  .service .meta{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-top:auto}
+  .price{font-size:1.5rem;font-weight:800;color:var(--accent)}
+  .price small{font-size:.8rem;color:var(--muted);font-weight:600}
+  .dur{font-size:.82rem;color:var(--muted);background:rgba(255,77,141,.1);padding:4px 11px;border-radius:999px}
+
+  /* ---------- ФОТО С ПОДПИСЯМИ ---------- */
+  figure.photo{margin:0}
+  .ph{
+    aspect-ratio:4/3;border-radius:14px;display:grid;place-items:center;font-size:3rem;
+    background:linear-gradient(135deg,#3a1226,#5c1f3d);position:relative;overflow:hidden;
+    border:1px solid var(--border);transition:transform .4s;
+  }
+  .ph::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 30% 20%,rgba(255,77,141,.35),transparent 62%)}
+  figure.photo:hover .ph{transform:scale(1.03)}
+  figcaption{font-size:.84rem;color:var(--muted);padding-top:10px;line-height:1.45}
+
+  /* ---------- МАСТЕРА ---------- */
+  .master{text-align:center}
+  .master .ava{
+    width:96px;height:96px;border-radius:50%;margin:0 auto 16px;display:grid;place-items:center;
+    font-size:2.4rem;background:linear-gradient(135deg,#5c1f3d,#8a2d5b);
+    border:2px solid rgba(255,77,141,.45);
+  }
+  .master .role{color:var(--accent2);font-size:.85rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-bottom:8px}
+
+  /* ---------- КАЛЬКУЛЯТОР ---------- */
+  .calc{display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px}
+  .field{display:flex;flex-direction:column;gap:8px}
+  .field label{font-size:.85rem;color:var(--muted);font-weight:600}
+  select,input,textarea{
+    width:100%;padding:14px 16px;border-radius:12px;font-family:inherit;font-size:.98rem;
+    background:#1a0712;border:1px solid var(--border);color:var(--text);
+    transition:border-color .25s, box-shadow .25s;outline:none;
+  }
+  select:focus,input:focus,textarea:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(255,77,141,.16)}
+  .calc-total{
+    margin-top:24px;display:flex;align-items:center;justify-content:space-between;gap:16px;
+    background:rgba(255,77,141,.09);border:1px dashed rgba(255,77,141,.5);
+    border-radius:14px;padding:20px 24px;flex-wrap:wrap;
+  }
+  .calc-total strong{font-size:1.9rem;color:var(--accent);font-weight:800}
+
+  /* ---------- ОТЗЫВЫ ---------- */
+  .review .stars{color:#ffcf4d;letter-spacing:3px;margin-bottom:10px;font-size:.95rem}
+  .review .who{display:flex;align-items:center;gap:12px;margin-top:16px}
+  .review .who .av{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;
+    background:linear-gradient(135deg,#5c1f3d,#8a2d5b);font-weight:800;color:var(--accent2)}
+  .review .who b{display:block;font-size:.95rem}
+  .review .who span{font-size:.8rem;color:var(--muted)}
+
+  /* ---------- FAQ ---------- */
+  .faq details{
+    background:linear-gradient(160deg,var(--card),var(--card2));
+    border:1px solid var(--border);border-radius:14px;margin-bottom:14px;
+    overflow:hidden;transition:border-color .3s;
+  }
+  .faq details[open]{border-color:rgba(255,77,141,.55)}
+  .faq summary{
+    cursor:pointer;padding:20px 24px;font-weight:700;font-size:1.02rem;
+    list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;
+  }
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";color:var(--accent);font-size:1.5rem;font-weight:400;transition:transform .3s}
+  .faq details[open] summary::after{transform:rotate(45deg)}
+  .faq .answer{padding:0 24px 22px;color:var(--muted)}
+
+  /* ---------- КАРТА / КОНТАКТЫ ---------- */
+  .contact-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:start}
+  .map-box{border-radius:var(--radius);overflow:hidden;border:1px solid var(--border);background:var(--card)}
+  .map-box iframe{display:block;width:100%;height:330px;border:0;filter:grayscale(.35) contrast(1.05)}
+  .info-row{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid rgba(75,26,51,.6)}
+  .info-row:last-child{border-bottom:0}
+  .info-row .ic{font-size:1.2rem}
+  .info-row b{display:block;font-size:.82rem;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.08em}
+  .form-note{font-size:.85rem;color:var(--muted);margin-top:14px;text-align:center}
+  .form-note a{text-decoration:underline}
+
+  /* ---------- ПОДВАЛ ---------- */
+  footer{border-top:1px solid var(--border);padding:48px 0 34px;margin-top:40px;background:rgba(20,6,12,.6)}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}
+  .foot-grid h4{font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:14px}
+  .foot-links{display:flex;flex-direction:column;gap:10px}
+  .foot-links a{font-size:.94rem;color:var(--muted)}
+  .foot-links a:hover{color:var(--accent)}
+  .copyright{margin-top:34px;padding-top:22px;border-top:1px solid var(--border);font-size:.84rem;color:var(--muted);text-align:center}
+
+  /* ---------- МОБИЛЬНАЯ ЗАКРЕПЛЁННАЯ КНОПКА ---------- */
+  .mobile-cta{
+    position:fixed;left:0;right:0;bottom:0;z-index:80;display:none;gap:10px;
+    padding:12px 14px calc(12px + env(safe-area-inset-bottom));
+    background:rgba(18,6,12,.94);backdrop-filter:blur(14px);
+    border-top:1px solid var(--border);
+  }
+  .mobile-cta .btn{flex:1;padding:14px 10px;font-size:.95rem}
+
+  /* ---------- СТРАНИЦЫ-ЗАГЛУШКИ ---------- */
+  .simple-page{padding:80px 0 90px;min-height:60vh}
+  .simple-page .card{padding:38px}
+  .big-404{font-size:clamp(5rem,18vw,10rem);font-weight:900;line-height:1;
+    background:linear-gradient(135deg,#ff4d8d,#ff9dc0);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .thanks-ico{font-size:5rem;margin-bottom:10px}
+  .simple-page h2{margin-bottom:18px}
+  .simple-page p{color:var(--muted);margin-bottom:14px}
+  .simple-page ul{color:var(--muted);margin:0 0 18px 20px}
+  .simple-page li{margin-bottom:8px}
+
+  /* ---------- ПОЯВЛЕНИЕ ПРИ СКРОЛЛЕ ---------- */
+  .reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease, transform .7s cubic-bezier(.22,.9,.3,1)}
+  .reveal.in{opacity:1;transform:none}
+
+  /* ---------- АДАПТИВ ---------- */
+  @media (max-width:980px){
+    .hero-grid{grid-template-columns:1fr;gap:34px}
+    .hero-photo{max-width:420px;aspect-ratio:4/3}
+    .grid-3{grid-template-columns:repeat(2,1fr)}
+    .calc{grid-template-columns:1fr 1fr}
+    .contact-grid{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:860px){
+    body{padding-bottom:84px}
+    .mobile-cta{display:flex}
+    .nav{order:3;width:100%;margin-left:0;overflow-x:auto;flex-wrap:nowrap;padding-bottom:4px}
+    .nav::-webkit-scrollbar{display:none}
+    .header-call{margin-left:auto}
+    .section{padding:52px 0}
+    .hero{padding:44px 0 40px}
+  }
+  @media (max-width:620px){
+    .grid-3,.grid-2,.calc{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr}
+    .hero-actions .btn{flex:1}
+    .simple-page .card{padding:26px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important}
+    .reveal{opacity:1;transform:none}
+  }
+</style>
+</head>
+<body>
+
+<!-- ================= ХЕДЕР ================= -->
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#/" class="logo">💅 <span>Nail<em>Room</em></span></a>
+    <nav class="nav">
+      <a href="#/">Главная</a>
+      <a href="#/catalog">Каталог</a>
+      <a href="#/masters">Мастера</a>
+      <a href="#/calculator">Калькулятор</a>
+      <a href="#/reviews">Отзывы</a>
+      <a href="#/faq">Вопросы</a>
+      <a href="#/contacts">Контакты</a>
+    </nav>
+    <!-- КНОПКА ПОЗВОНИТЬ -->
+    <a href="tel:+375291234567" class="btn btn-ghost header-call">📞 Позвонить</a>
+  </div>
+</header>
+
+<main>
+
+<!-- ================= ГЛАВНАЯ ================= -->
+<div id="page-home" class="page active">
+
+  <!-- HERO: ПОНЯТНЫЕ КНОПКИ НА ПЕРВОМ ЭКРАНЕ -->
+  <section class="hero" id="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Студия маникюра · Минск</span>
+        <h1>Маникюр, который<br>хочется <span class="accent">трогать</span></h1>
+        <p class="lead">
+          Аккуратная форма, стойкое покрытие и стерильные инструменты.
+          Студия NailRoom в центре Минска — работаем ежедневно с 09:00 до 21:00.
+        </p>
+        <div class="hero-actions">
+          <a href="#/contacts" class="btn btn-primary">Записаться онлайн</a>
+          <a href="#/catalog" class="btn btn-ghost">Смотреть каталог</a>
+          <a href="tel:+375291234567" class="btn btn-ghost">📞 Позвонить</a>
+        </div>
+        <div class="badge-2h">
+          <span class="dot"></span>
+          Отвечаем на заявки в течение 2 часов
+        </div>
+      </div>
+
+      <figure class="photo hero-photo">
+        <span>💅</span>
+        <figcaption>Работа мастера Алины: нюдовый гель-лак с тонкой линией френча. Фото из студии NailRoom.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- КАТАЛОГ -->
+  <section class="section" id="catalog">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Каталог услуг</span>
+        <h2>Выберите свой маникюр</h2>
+        <p class="lead">Все цены указаны в белорусских рублях (BYN) и уже включают снятие старого покрытия.</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card service reveal">
+          <div class="ico">✨</div>
+          <h3>Классический маникюр</h3>
+          <p class="lead" style="font-size:.94rem">Аппаратная обработка кутикулы, придание формы, уход маслом.</p>
+          <div class="meta"><span class="price">45 <small>BYN</small></span><span class="dur">60 мин</span></div>
+          <button class="btn btn-primary btn-sm" data-pick="Классический маникюр — 45 BYN">Выбрать</button>
+        </article>
+
+        <article class="card service reveal">
+          <div class="ico">💅</div>
+          <h3>Маникюр + гель-лак</h3>
+          <p class="lead" style="font-size:.94rem">Стойкое покрытие до 4 недель, более 200 оттенков в наличии.</p>
+          <div class="meta"><span class="price">65 <small>BYN</small></span><span class="dur">90 мин</span></div>
+          <button class="btn btn-primary btn-sm" data-pick="Маникюр + гель-лак — 65 BYN">Выбрать</button>
+        </article>
+
+        <article class="card service reveal">
+          <div class="ico">🌸</div>
+          <h3>Наращивание ногтей</h3>
+          <p class="lead" style="font-size:.94rem">Гель или полигель, любая длина и форма, моделирование на формах.</p>
+          <div class="meta"><span class="price">110 <small>BYN</small></span><span class="dur">150 мин</span></div>
+          <button class="btn btn-primary btn-sm" data-pick="Наращивание ногтей — 110 BYN">Выбрать</button>
+        </article>
+
+        <article class="card service reveal">
+          <div class="ico">🦶</div>
+          <h3>Педикюр + покрытие</h3>
+          <p class="lead" style="font-size:.94rem">Обработка стоп, удаление огрубевшей кожи, гель-лак.</p>
+          <div class="meta"><span class="price">75 <small>BYN</small></span><span class="dur">90 мин</span></div>
+          <button class="btn btn-primary btn-sm" data-pick="Педикюр + покрытие — 75 BYN">Выбрать</button>
+        </article>
+
+        <article class="card service reveal">
+          <div class="ico">🎨</div>
+          <h3>Дизайн и роспись</h3>
+          <p class="lead" style="font-size:.94rem">Френч, втирка, слайдеры, ручная роспись и объёмный дизайн.</p>
+          <div class="meta"><span class="price">25 <small>BYN</small></span><span class="dur">30 мин</span></div>
+          <button class="btn btn-primary btn-sm" data-pick="Дизайн и роспись — 25 BYN">Выбрать</button>
+        </article>
+
+        <article class="card service reveal">
+          <div class="ico">🧴</div>
+          <h3>Снятие покрытия</h3>
+          <p class="lead" style="font-size:.94rem">Бережное снятие гель-лака или наращивания без вреда для ногтя.</p>
+          <div class="meta"><span class="price">15 <small>BYN</small></span><span class="dur">30 мин</span></div>
+          <button class="btn btn-primary btn-sm" data-pick="Снятие покрытия — 15 BYN">Выбрать</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- МАСТЕРА -->
+  <section class="section" id="masters">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Наши мастера</span>
+        <h2>Кто будет делать ваш маникюр</h2>
+        <p class="lead">Каждый мастер проходит обучение по стерилизации и работает только с проверенными материалами.</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card master reveal">
+          <div class="ava">👩‍🎨</div>
+          <h3>Алина Ковалёва</h3>
+          <div class="role">Топ-мастер · 7 лет опыта</div>
+          <p class="lead" style="font-size:.93rem">Специализация: сложный дизайн, роспись, укрепление ногтей.</p>
+        </article>
+        <article class="card master reveal">
+          <div class="ava">👩‍🔬</div>
+          <h3>Мария Савицкая</h3>
+          <div class="role">Мастер маникюра · 4 года</div>
+          <p class="lead" style="font-size:.93rem">Специализация: идеальная форма, аппаратный маникюр, нюдовые оттенки.</p>
+        </article>
+        <article class="card master reveal">
+          <div class="ava">👩‍⚕️</div>
+          <h3>Дарья Лебедева</h3>
+          <div class="role">Подолог · 5 лет опыта</div>
+          <p class="lead" style="font-size:.93rem">Специализация: педикюр, работа с проблемными стопами.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- КАЛЬКУЛЯТОР -->
+  <section class="section" id="calculator">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Калькулятор</span>
+        <h2>Посчитайте стоимость заранее</h2>
+        <p class="lead">Выберите услугу, длину и дизайн — итоговая цена отобразится сразу, в BYN.</p>
+      </div>
+
+      <div class="card reveal">
+        <div class="calc">
+          <div class="field">
+            <label for="calc-service">Услуга</label>
+            <select id="calc-service">
+              <option value="45">Классический маникюр — 45 BYN</option>
+              <option value="65" selected>Маникюр + гель-лак — 65 BYN</option>
+              <option value="110">Наращивание ногтей — 110 BYN</option>
+              <option value="75">Педикюр + покрытие — 75 BYN</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="calc-length">Длина ногтей</label>
+            <select id="calc-length">
+              <option value="0">Короткая — +0 BYN</option>
+              <option value="10">Средняя — +10 BYN</option>
+              <option value="20">Длинная — +20 BYN</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="calc-design">Дизайн</label>
+            <select id="calc-design">
+              <option value="0">Без дизайна — +0 BYN</option>
+              <option value="15">Френч — +15 BYN</option>
+              <option value="25">Роспись — +25 BYN</option>
+            </select>
+          </div>
+        </div>
+        <div class="calc-total">
+          <span>Итого примерно:</span>
+          <strong id="calc-total">65 BYN</strong>
+        </div>
+        <p class="form-note">Точную стоимость мастер подтвердит после осмотра ногтей.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ОТЗЫВЫ -->
+  <section class="section" id="reviews">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Отзывы</span>
+        <h2>Что говорят клиенты</h2>
+        <p class="lead">Реальные отзывы с отметкой даты визита — без редактуры.</p>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="card review reveal">
+          <div class="stars">★★★★★</div>
+          <p>«Хожу к Алине третий год. Покрытие держится ровно 4 недели, ни одного скола. Отдельное спасибо за стерилизацию — всё вскрывают при тебе.»</p>
+          <div class="who"><span class="av">Е</span><div><b>Екатерина В.</b><span>14 марта 2025 · Маникюр + гель-лак</span></div></div>
+        </article>
+
+        <article class="card review reveal">
+          <div class="stars">★★★★★</div>
+          <p>«Записалась онлайн вечером, через час уже перезвонили и подтвердили время. Сделали наращивание — форма идеальная, ничего не мешает.»</p>
+          <div class="who"><span class="av">О</span><div><b>Ольга М.</b><span>2 марта 2025 · Наращивание ногтей</span></div></div>
+        </article>
+
+        <article class="card review reveal">
+          <div class="stars">★★★★★</div>
+          <p>«Педикюр у Дарьи — это отдельный вид терапии. Аккуратно, без боли и без спешки. Цены адекватные, всё честно в BYN.»</p>
+          <div class="who"><span class="av">Н</span><div><b>Наталья С.</b><span>21 февраля 2025 · Педикюр + покрытие</span></div></div>
+        </article>
+
+        <article class="card review reveal">
+          <div class="stars">★★★★☆</div>
+          <p>«Очень уютная студия, есть где подождать с кофе. Единственное — в субботу лучше записываться заранее, всё занято.»</p>
+          <div class="who"><span class="av">А</span><div><b>Анна П.</b><span>9 февраля 2025 · Классический маникюр</span></div></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">FAQ</span>
+        <h2>5 частых вопросов</h2>
+        <p class="lead">Не нашли ответ? Напишите нам — ответим в течение 2 часов.</p>
+      </div>
+
+      <div class="faq reveal">
+        <details open>
+          <summary>Сколько длится маникюр?</summary>
+          <div class="answer">Классический маникюр — около 60 минут, маникюр с гель-лаком — 90 минут, наращивание — до 2,5 часов. Точное время мастер скажет при записи.</div>
+        </details>
+        <details>
+          <summary>Как записаться на маникюр?</summary>
+          <div class="answer">Оставьте заявку в форме на сайте или позвоните по телефону <a href="tel:+375291234567">+375 (29) 123-45-67</a>. Мы отвечаем на заявки в течение 2 часов в рабочее время.</div>
+        </details>
+        <details>
+          <summary>Можно ли снять покрытие, сделанное в другом салоне?</summary>
+          <div class="answer">Да, снимаем покрытие любой сложности. Снятие уже входит в стоимость маникюра с покрытием — доплачивать не нужно.</div>
+        </details>
+        <details>
+          <summary>Что делать, если нужно перенести запись?</summary>
+          <div class="answer">Сообщите нам минимум за 3 часа по телефону — бесплатно перенесём запись на удобное время без потери очереди.</div>
+        </details>
+        <details>
+          <summary>Какие материалы и стерилизацию вы используете?</summary>
+          <div class="answer">Работаем на гипоаллергенных покрытиях премиальных брендов. Инструменты проходят стерилизацию в автоклаве и сухожаре, крафт-пакеты вскрываются при клиенте.</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- КОНТАКТЫ + КАРТА + ФОРМА -->
+  <section class="section" id="contacts">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Контакты</span>
+        <h2>Записаться и найти нас</h2>
+        <p class="lead">Оставьте заявку — перезвоним в течение 2 часов и подтвердим время.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="reveal">
+          <div class="card">
+            <div class="info-row"><span class="ic">📍</span><div><b>Адрес</b>г. Минск, ул. Зыбицкая, 6, 2 этаж, каб. 21</div></div>
+            <div class="info-row"><span class="ic">📞</span><div><b>Телефон</b><a href="tel:+375291234567">+375 (29) 123-45-67</a></div></div>
+            <div class="info-row"><span class="ic">🕘</span><div><b>Часы работы</b>Ежедневно с 09:00 до 21:00</div></div>
+            <div class="info-row"><span class="ic">🚇</span><div><b>Как добраться</b>Метро «Немига», выход №2 — 5 минут пешком. Вход со двора, рядом с кофейней. Есть парковка.</div></div>
+          </div>
+
+          <div class="map-box reveal" style="margin-top:22px">
+            <iframe
+              title="Карта: студия NailRoom, Минск, ул. Зыбицкая, 6"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=27.5460%2C53.8990%2C27.5660%2C53.9100&layer=mapnik&marker=53.9045%2C27.5560"
+              loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+          <p class="form-note" style="text-align:left">Карта: ул. Зыбицкая, 6 — 5 минут от метро «Немига».</p>
+        </div>
+
+        <div class="reveal">
+          <div class="card">
+            <h3 style="margin-bottom:6px">Онлайн-запись</h3>
+            <p class="lead" style="font-size:.93rem;margin-bottom:22px">Заполните форму — свободное время подтвердим звонком.</p>
+
+            <form data-booking novalidate>
+              <div class="field" style="margin-bottom:16px">
+                <label for="name">Ваше имя *</label>
+                <input id="name" name="name" type="text" placeholder="Например, Анна" required>
+              </div>
+              <div class="field" style="margin-bottom:16px">
+                <label for="phone">Телефон *</label>
+                <input id="phone" name="phone" type="tel" placeholder="+375 (__) ___-__-__" required>
+              </div>
+              <div class="field" style="margin-bottom:16px">
+                <label for="service">Услуга</label>
+                <select id="service" name="service">
+                  <option>Классический маникюр — 45 BYN</option>
+                  <option selected>Маникюр + гель-лак — 65 BYN</option>
+                  <option>Наращивание ногтей — 110 BYN</option>
+                  <option>Педикюр + покрытие — 75 BYN</option>
+                  <option>Дизайн и роспись — 25 BYN</option>
+                  <option>Снятие покрытия — 15 BYN</option>
+                </select>
+              </div>
+              <div class="field" style="margin-bottom:20px">
+                <label for="comment">Комментарий</label>
+                <textarea id="comment" name="comment" rows="3" placeholder="Удобная дата и время, пожелания по дизайну"></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary" style="width:100%">Отправить заявку</button>
+              <p class="form-note">
+                Нажимая кнопку, вы соглашаетесь с
+                <a href="#/privacy">политикой конфиденциальности</a>.
+              </p>
+              <p class="form-note" style="color:var(--accent2);font-weight:600">⏱ Отвечаем в течение 2 часов</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div><!-- /page-home -->
+
+<!-- ================= СТРАНИЦА СПАСИБО ================= -->
+<div id="page-thanks" class="page">
+  <section class="simple-page">
+    <div class="wrap" style="max-width:720px">
+      <div class="card">
+        <div class="thanks-ico">🎉</div>
+        <h2>Спасибо! Заявка отправлена</h2>
+        <p>Мы получили вашу заявку и уже передали её администратору студии NailRoom.</p>
+        <p><strong style="color:var(--accent)">Что дальше:</strong></p>
+        <ul>
+          <li>Перезвоним в течение 2 часов в рабочее время (09:00–21:00).</li>
+          <li>Подтвердим свободное время и мастера.</li>
+          <li>Напомним о визите за день до записи.</li>
+        </ul>
+        <p>Если нужно срочно — звоните: <a href="tel:+375291234567">+375 (29) 123-45-67</a>.</p>
+        <div class="hero-actions" style="margin-top:26px">
+          <a href="#/" class="btn btn-primary">На главную</a>
+          <a href="#/catalog" class="btn btn-ghost">Посмотреть каталог</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ================= ПОЛИТИКА КОНФИДЕНЦИАЛЬНОСТИ ================= -->
+<div id="page-privacy" class="page">
+  <section class="simple-page">
+    <div class="wrap" style="max-width:820px">
+      <div class="card">
+        <h2>Политика конфиденциальности</h2>
+        <p>Настоящая политика описывает, как студия NailRoom (г. Минск, ул. Зыбицкая, 6) обрабатывает персональные данные посетителей сайта.</p>
+
+        <h3 style="margin-top:22px">1. Какие данные мы собираем</h3>
+        <p>Только то, что вы указываете сами в форме записи: имя, номер телефона, комментарий и выбранная услуга.</p>
+
+        <h3 style="margin-top:22px">2. Зачем мы их используем</h3>
+        <p>Исключительно для связи с вами и подтверждения записи на маникюр. Мы не передаём данные третьим лицам и не используем их для рекламы без вашего согласия.</p>
+
+        <h3 style="margin-top:22px">3. Срок хранения</h3>
+        <p>Данные хранятся не дольше 12 месяцев с момента последнего обращения. Вы можете в любой момент попросить удалить их.</p>
+
+        <h3 style="margin-top:22px">4. Cookies</h3>
+        <p>Сайт может использовать технические cookies для корректной работы страниц. Они не содержат персональных данных.</p>
+
+        <h3 style="margin-top:22px">5. Ваши права</h3>
+        <p>Вы вправе запросить информацию о своих данных, их изменение или удаление. Напишите нам на <a href="mailto:hello@nailroom.by">hello@nailroom.by</a> или позвоните по телефону <a href="tel:+375291234567">+375 (29) 123-45-67</a>.</p>
+
+        <div class="hero-actions" style="margin-top:28px">
+          <a href="#/" class="btn btn-primary">Вернуться на главную</a>
+          <a href="#/contacts" class="btn btn-ghost">Записаться</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ================= 404 ================= -->
+<div id="page-404" class="page">
+  <section class="simple-page">
+    <div class="wrap" style="max-width:720px;text-align:center">
+      <div class="card">
+        <div class="big-404">404</div>
+        <h2>Такой страницы нет</h2>
+        <p>Возможно, ссылка устарела или в адресе опечатка. Но ваш маникюр всё ещё ждёт вас.</p>
+        <div class="hero-actions" style="justify-content:center;margin-top:26px">
+          <a href="#/" class="btn btn-primary">На главную</a>
+          <a href="#/catalog" class="btn btn-ghost">Каталог услуг</a>
+          <a href="tel:+375291234567" class="btn btn-ghost">📞 Позвонить</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+</main>
+
+<!-- ================= ПОДВАЛ ================= -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a href="#/" class="logo" style="margin-bottom:14px">💅 <span>Nail<em>Room</em></span></a>
+        <p class="lead" style="font-size:.92rem">Студия маникюра и педикюра в центре Минска. Работаем ежедневно с 09:00 до 21:00.</p>
+        <p style="margin-top:14px"><a href="tel:+375291234567">+375 (29) 123-45-67</a></p>
+      </div>
+      <div>
+        <h4>Услуги</h4>
+        <div class="foot-links">
+          <a href="#/catalog">Маникюр</a>
+          <a href="#/catalog">Педикюр</a>
+          <a href="#/catalog">Наращивание ногтей</a>
+          <a href="#/calculator">Калькулятор цен</a>
+        </div>
+      </div>
+      <div>
+        <h4>Информация</h4>
+        <div class="foot-links">
+          <a href="#/masters">Наши мастера</a>
+          <a href="#/reviews">Отзывы</a>
+          <a href="#/faq">Частые вопросы</a>
+          <a href="#/contacts">Контакты и карта</a>
+          <a href="#/privacy">Политика конфиденциальности</a>
+        </div>
+      </div>
+    </div>
+    <div class="copyright">
+      © <span id="year"></span> NailRoom · Минск, ул. Зыбицкая, 6 · Все цены указаны в BYN
+    </div>
+  </div>
+</footer>
+
+<!-- ЗАКРЕПЛЁННАЯ КНОПКА ЗАЯВКИ НА ТЕЛЕФОНЕ -->
+<div class="mobile-cta">
+  <a href="#/contacts" class="btn btn-primary">Записаться</a>
+  <a href="tel:+375291234567" class="btn btn-ghost">📞 Позвонить</a>
+</div>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ---------- УНИКАЛЬНЫЕ ЗАГОЛОВКИ И МЕТА-ОПИСАНИЯ ДЛЯ КАЖДОЙ СТРАНИЦЫ ---------- */
+  var routes = {
+    "/": {
+      page: "home",
+      title: "Маникюр в Минске — студия NailRoom | Онлайн-запись",
+      desc: "Студия маникюра NailRoom в Минске: маникюр, педикюр, наращивание ногтей. Цены в BYN, онлайн-запись, ответим в течение 2 часов."
+    },
+    "/catalog": {
+      page: "home", scroll: "catalog",
+      title: "Каталог маникюра и цены в BYN — NailRoom Минск",
+      desc: "Каталог услуг студии NailRoom: классический маникюр от 45 BYN, гель-лак от 65 BYN, наращивание от 110 BYN. Все цены в белорусских рублях."
+    },
+    "/masters": {
+      page: "home", scroll: "masters",
+      title: "Наши мастера маникюра — NailRoom Минск",
+      desc: "Мастера студии NailRoom: опыт от 4 до 7 лет, специализация на дизайне, аппаратном маникюре и педикюре. Выберите своего мастера."
+    },
+    "/calculator": {
+      page: "home", scroll: "calculator",
+      title: "Калькулятор стоимости маникюра в BYN — NailRoom",
+      desc: "Рассчитайте стоимость маникюра онлайн: выберите услугу, длину ногтей и дизайн. Итоговая цена сразу в белорусских рублях."
+    },
+    "/reviews": {
+      page: "home", scroll: "reviews",
+      title: "Отзывы клиентов о студии NailRoom — Минск",
+      desc: "Реальные отзывы клиентов студии NailRoom в Минске с датами визитов. Средняя оценка 4.9 из 5 по 128 отзывам."
+    },
+    "/faq": {
+      page: "home", scroll: "faq",
+      title: "Частые вопросы о маникюре — NailRoom Минск",
+      desc: "Ответы на 5 частых вопросов: сколько длится маникюр, как записаться, можно ли снять чужое покрытие, как перенести запись."
+    },
+    "/contacts": {
+      page: "home", scroll: "contacts",
+      title: "Контакты и карта — студия NailRoom, Минск",
+      desc: "Адрес студии NailRoom: Минск, ул. Зыбицкая, 6, 2 этаж. 5 минут от метро Немига. Телефон +375 (29) 123-45-67. Онлайн-запись."
+    },
+    "/privacy": {
+      page: "privacy",
+      title: "Политика конфиденциальности — NailRoom",
+      desc: "Как студия NailRoom обрабатывает и защищает персональные данные клиентов, оставляющих заявку на маникюр."
+    },
+    "/thanks": {
+      page: "thanks",
+      title: "Спасибо за заявку — NailRoom Минск",
+      desc: "Заявка на маникюр успешно отправлена. Мы перезвоним в течение 2 часов и подтвердим время визита в студию NailRoom."
+    },
+    "/404": {
+      page: "404",
+      title: "Страница не найдена (404) — NailRoom",
+      desc: "Запрашиваемая страница не найдена. Перейдите на главную страницу студии маникюра NailRoom в Минске."
+    }
+  };
+
+  var metaDesc = document.querySelector('meta[name="description"]');
+  var currentPageEl = null;
+
+  /* ---------- РОУТЕР + АНИМАЦИЯ ПЕРЕХОДА ---------- */
+  function render() {
+    var raw = location.hash.replace(/^#/, "");
+    if (!raw) raw = "/";
+    // поддержка ссылок вида #/catalog и #catalog
+    if (raw.charAt(0) !== "/") raw = "/" + raw;
+
+    var route = routes[raw] || routes["/404"];
+    var targetId = "page-" + route.page;
+    var el = document.getElementById(targetId);
+    if (!el) { el = document.getElementById("page-404"); route = routes["/404"]; }
+
+    // скрываем все страницы
+    var pages = document.querySelectorAll(".page");
+    for (var i = 0; i < pages.length; i++) pages[i].classList.remove("active");
+
+    el.classList.add("active");
+
+    // уникальный title + meta description
+    document.title = route.title;
+    if (metaDesc) metaDesc.setAttribute("content", route.desc);
+
+    // анимация появления контента
+    el.classList.remove("anim");
+    void el.offsetWidth;
+    el.classList.add("anim");
+
+    // активная ссылка в навигации
+    var navLinks = document.querySelectorAll(".nav a");
+    for (var j = 0; j < navLinks.length; j++) {
+      navLinks[j].classList.toggle("active", navLinks[j].getAttribute("href") === "#" + raw);
+    }
+
+    // прокрутка
+    if (route.scroll) {
+      var target = document.getElementById(route.scroll);
+      window.setTimeout(function () {
+        if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+      }, 80);
+    } else {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+  }
+
+  window.addEventListener("hashchange", render);
+
+  /* ---------- ФОРМА → СТРАНИЦА "СПАСИБО" ---------- */
+  var forms = document.querySelectorAll("form[data-booking]");
+  for (var f = 0; f < forms.length; f++) {
+    forms[f].addEventListener("submit", function (e) {
+      e.preventDefault();
+      var name = this.querySelector('input[name="name"]');
+      var phone = this.querySelector('input[name="phone"]');
+
+      var ok = true;
+      [name, phone].forEach(function (inp) {
+        if (!inp) return;
+        if (!inp.value.trim()) {
+          ok = false;
+          inp.style.borderColor = "#ff4d8d";
+          inp.style.boxShadow = "0 0 0 3px rgba(255,77,141,.25)";
+        } else {
+          inp.style.borderColor = "";
+          inp.style.boxShadow = "";
+        }
+      });
+
+      if (!ok) return;
+
+      this.reset();
+      location.hash = "#/thanks";
+    });
+  }
+
+  /* ---------- КНОПКИ "ВЫБРАТЬ" В КАТАЛОГЕ ---------- */
+  var pickButtons = document.querySelectorAll("[data-pick]");
+  for (var p = 0; p < pickButtons.length; p++) {
+    pickButtons[p].addEventListener("click", function () {
+      var value = this.getAttribute("data-pick");
+      var sel = document.getElementById("service");
+      if (sel) {
+        for (var k = 0; k < sel.options.length; k++) {
+          if (sel.options[k].text.trim() === value.trim()) { sel.selectedIndex = k; break; }
+        }
+      }
+      location.hash = "#/contacts";
+      window.setTimeout(function () {
+        var nameInput = document.getElementById("name");
+        if (nameInput) nameInput.focus({ preventScroll: true });
+      }, 900);
+    });
+  }
+
+  /* ---------- КАЛЬКУЛЯТОР СТОИМОСТИ (BYN) ---------- */
+  var cs = document.getElementById("calc-service");
+  var cl = document.getElementById("calc-length");
+  var cd = document.getElementById("calc-design");
+  var ct = document.getElementById("calc-total");
+
+  function recalc() {
+    if (!cs || !cl || !cd || !ct) return;
+    var total = Number(cs.value) + Number(cl.value) + Number(cd.value);
+    ct.textContent = total + " BYN";
+  }
+  [cs, cl, cd].forEach(function (s) { if (s) s.addEventListener("change", recalc); });
+  recalc();
+
+  /* ---------- ПОЯВЛЕНИЕ БЛОКОВ ПРИ СКРОЛЛЕ ---------- */
+  var revealItems = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("in");
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
+
+    for (var r = 0; r < revealItems.length; r++) io.observe(revealItems[r]);
+  } else {
+    for (var r2 = 0; r2 < revealItems.length; r2++) revealItems[r2].classList.add("in");
+  }
+
+  /* ---------- ПРОЧЕЕ ---------- */
+  var yearEl = document.getElementById("year");
+  if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+  // старт
+  render();
+})();
+</script>
+</body>
+  </html>
